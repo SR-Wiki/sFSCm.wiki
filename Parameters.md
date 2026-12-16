@@ -20,8 +20,8 @@ MATLAB name-value options are in **camelCase**. Sampling inputs are in **µm**; 
 
 The defaults are **not** substitutes for acquisition calibration. Input arrays follow `(Y,X,T)` or `(Y,X,Z)`, unlike Python. Optional global curve extrapolation applies to 1/7 only; local srFRC fallback criteria remain internal.
 
-See the [advanced parameter reference](https://github.com/SR-Wiki/srFRCm/blob/main/docs/advancedParameters.md) and MATLAB function help for the full API.
+See the [advanced parameter reference](https://github.com/SR-Wiki/sFSCm/blob/main/docs/advancedParameters.md) and MATLAB function help for the full API.
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCm)
+[Wiki home](https://github.com/SR-Wiki/sFSCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCm)

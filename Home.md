@@ -1,10 +1,10 @@
-# srFRCm Wiki
+# sFSCm Wiki
 
 **MATLAB implementation of the single-acquisition sFRC/sFSC resolution-estimation framework.**
 
-Welcome to the **srFRCm** Wiki. This documentation provides an introduction to the method, an illustrated overview of the analysis workflow, and step-by-step guides to installation, example datasets, parameters, and interpretation of resolution estimates.
+Welcome to the **sFSCm** Wiki. This documentation provides an introduction to the method, an illustrated overview of the analysis workflow, and step-by-step guides to installation, example datasets, parameters, and interpretation of resolution estimates.
 
-**Explore:** [Getting started](https://github.com/SR-Wiki/srFRCm/wiki/Getting-Started) · [Method overview](https://github.com/SR-Wiki/srFRCm/wiki/Method-Overview) · [sFRC](https://github.com/SR-Wiki/srFRCm/wiki/sFRC) · [sFSC and DRI](https://github.com/SR-Wiki/srFRCm/wiki/sFSC-and-DRI) · [srFRC](https://github.com/SR-Wiki/srFRCm/wiki/srFRC)
+**Explore:** [Getting started](https://github.com/SR-Wiki/sFSCm/wiki/Getting-Started) · [Method overview](https://github.com/SR-Wiki/sFSCm/wiki/Method-Overview) · [sFRC](https://github.com/SR-Wiki/sFSCm/wiki/sFRC) · [sFSC and DRI](https://github.com/SR-Wiki/sFSCm/wiki/sFSC-and-DRI) · [srFRC](https://github.com/SR-Wiki/sFSCm/wiki/srFRC)
 
 ## Overview of the framework
 
@@ -17,7 +17,7 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
 ### Framework schematic and representative applications
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/SR-Wiki/srFRCm/images/fig1.png" alt="Figure 1: single-frame FRC, anisotropic 3D FSC with DRI, and representative microscopy and local resolution mapping applications" width="760" />
+  <img src="https://raw.githubusercontent.com/wiki/SR-Wiki/sFSCm/images/fig1.png" alt="Figure 1: single-frame FRC, anisotropic 3D FSC with DRI, and representative microscopy and local resolution mapping applications" width="760" />
 </p>
 
 *Figure 1 | Single-acquisition resolution assessment framework.* **(a)** sFRC generates complementary 2D images by diagonal resampling, computes Fourier ring correlation, applies analytical correction, and determines a resolution cutoff. **(b)** sFSC generates complementary 3D observations and measures non-paraxial directional FSC cutoffs; **DRI** uses these measurements to infer anisotropic resolution. **(c–g)** Representative microscopy analyses and local-resolution mapping examples. The image is reproduced from `img/fig1.png` used in the project README. This Wiki includes its own copy at `images/fig1.png`.
@@ -30,7 +30,7 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
 
 **Typical output:** an FRC curve with cutoff frequency and an estimated lateral resolution. For undersampled images, carefully distinguish direct cutoff measurements from estimates involving curve extrapolation.
 
-[Read the sFRC guide](https://github.com/SR-Wiki/srFRCm/wiki/sFRC)
+[Read the sFRC guide](https://github.com/SR-Wiki/sFSCm/wiki/sFRC)
 
 ### 2. sFSC and DRI — 3D anisotropic resolution
 
@@ -38,7 +38,7 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
 
 **Typical output:** lateral and inferred axial resolution estimates, directional FSC information, and the fitting indicator `E_DRI`. The latter describes **model-fit consistency**, not the error relative to ground truth.
 
-[Read the sFSC and DRI guide](https://github.com/SR-Wiki/srFRCm/wiki/sFSC-and-DRI)
+[Read the sFSC and DRI guide](https://github.com/SR-Wiki/sFSCm/wiki/sFSC-and-DRI)
 
 ### 3. srFRC — spatially resolved resolution mapping
 
@@ -46,52 +46,52 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
 
 **Typical output:** a spatial-resolution map and summary statistics over valid local estimates. Background or unavailable pixels must not be interpreted as a measured resolution of zero.
 
-[Read the srFRC guide](https://github.com/SR-Wiki/srFRCm/wiki/srFRC)
+[Read the srFRC guide](https://github.com/SR-Wiki/sFSCm/wiki/srFRC)
 
 ## How to get started
 
-### Step 1 — Install srFRCm
+### Step 1 — Install sFSCm
 
-Windows 10 and MATLAB R2022b in the tested setup. The image-processing and fitting toolboxes are described in the repository README. Follow the project-specific [installation and getting-started guide](https://github.com/SR-Wiki/srFRCm/wiki/Getting-Started).
+Windows 10 and MATLAB R2022b in the tested setup. The image-processing and fitting toolboxes are described in the repository README. Follow the project-specific [installation and getting-started guide](https://github.com/SR-Wiki/sFSCm/wiki/Getting-Started).
 
 ### Step 2 — Run an example
 
-Clone [srFRCm](https://github.com/SR-Wiki/srFRCm), add the required `src/`, `src/Utils/`, and `src/fSNR/` paths, and run the three demos from `demos/`. Supply the original sampling of each image or volume. Example data are available from the [shared example-data release](https://github.com/SR-Wiki/srFRCj/releases/download/v1.0/example_data.zip).
+Clone [sFSCm](https://github.com/SR-Wiki/sFSCm), add the required `src/`, `src/Utils/`, and `src/fSNR/` paths, and run the three demos from `demos/`. Supply the original sampling of each image or volume. Example data are available from the [shared example-data release](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip).
 
 ### Step 3 — Choose the analysis and sampling
 
-MATLAB image matrices and volumes; 3D arrays use `(Y, X, Z)` order. Pixel sizes are supplied by the user in **µm**, while reported resolution values are in **nm**. Confirm the sampling convention and whether you are using the **single-acquisition** or **paired-acquisition** mode. Use the [parameter reference](https://github.com/SR-Wiki/srFRCm/wiki/Parameters) for the available settings.
+MATLAB image matrices and volumes; 3D arrays use `(Y, X, Z)` order. Pixel sizes are supplied by the user in **µm**, while reported resolution values are in **nm**. Confirm the sampling convention and whether you are using the **single-acquisition** or **paired-acquisition** mode. Use the [parameter reference](https://github.com/SR-Wiki/sFSCm/wiki/Parameters) for the available settings.
 
 ### Step 4 — Interpret and report results
 
-Choose the specified FRC/FSC threshold (**1/7** or **3-sigma**), check sampling adequacy, and review the [results and interpretation guide](https://github.com/SR-Wiki/srFRCm/wiki/Results-and-Interpretation) before comparing outputs across experiments or implementations. For reproducible analysis, record settings, pixel sizes, software versions and any extrapolation or DRI fitting caveats.
+Choose the specified FRC/FSC threshold (**1/7** or **3-sigma**), check sampling adequacy, and review the [results and interpretation guide](https://github.com/SR-Wiki/sFSCm/wiki/Results-and-Interpretation) before comparing outputs across experiments or implementations. For reproducible analysis, record settings, pixel sizes, software versions and any extrapolation or DRI fitting caveats.
 
-[MATLAB setup and demos](https://github.com/SR-Wiki/srFRCm/wiki/Getting-Started) · [Parameter reference](https://github.com/SR-Wiki/srFRCm/wiki/Parameters)
+[MATLAB setup and demos](https://github.com/SR-Wiki/sFSCm/wiki/Getting-Started) · [Parameter reference](https://github.com/SR-Wiki/sFSCm/wiki/Parameters)
 
 ## Documentation map
 
 | Topic | Documentation |
 | --- | --- |
-| Installation and example data | [Getting started](https://github.com/SR-Wiki/srFRCm/wiki/Getting-Started) |
-| How the method works | [Scientific principles](https://github.com/SR-Wiki/srFRCm/wiki/Method-Overview) |
-| Global 2D resolution | [sFRC](https://github.com/SR-Wiki/srFRCm/wiki/sFRC) |
-| Anisotropic 3D resolution | [sFSC and DRI](https://github.com/SR-Wiki/srFRCm/wiki/sFSC-and-DRI) |
-| Local resolution maps | [srFRC](https://github.com/SR-Wiki/srFRCm/wiki/srFRC) |
-| All parameters and defaults | [Parameters](https://github.com/SR-Wiki/srFRCm/wiki/Parameters) |
-| Output interpretation and limitations | [Results and interpretation](https://github.com/SR-Wiki/srFRCm/wiki/Results-and-Interpretation) |
-| Common installation and runtime issues | [Troubleshooting](https://github.com/SR-Wiki/srFRCm/wiki/Troubleshooting) |
-| Reporting and reproducibility | [Reproducibility](https://github.com/SR-Wiki/srFRCm/wiki/Reproducibility) |
+| Installation and example data | [Getting started](https://github.com/SR-Wiki/sFSCm/wiki/Getting-Started) |
+| How the method works | [Scientific principles](https://github.com/SR-Wiki/sFSCm/wiki/Method-Overview) |
+| Global 2D resolution | [sFRC](https://github.com/SR-Wiki/sFSCm/wiki/sFRC) |
+| Anisotropic 3D resolution | [sFSC and DRI](https://github.com/SR-Wiki/sFSCm/wiki/sFSC-and-DRI) |
+| Local resolution maps | [srFRC](https://github.com/SR-Wiki/sFSCm/wiki/srFRC) |
+| All parameters and defaults | [Parameters](https://github.com/SR-Wiki/sFSCm/wiki/Parameters) |
+| Output interpretation and limitations | [Results and interpretation](https://github.com/SR-Wiki/sFSCm/wiki/Results-and-Interpretation) |
+| Common installation and runtime issues | [Troubleshooting](https://github.com/SR-Wiki/sFSCm/wiki/Troubleshooting) |
+| Reporting and reproducibility | [Reproducibility](https://github.com/SR-Wiki/sFSCm/wiki/Reproducibility) |
 
 ## Related implementations and manuscript
 
 Three implementations of the same underlying framework are maintained for different analysis environments:
 
-- [srFRCpy — Python](https://github.com/SR-Wiki/srFRCpy)
-- [srFRCm — MATLAB](https://github.com/SR-Wiki/srFRCm)
-- [srFRCj — Fiji/ImageJ](https://github.com/SR-Wiki/srFRCj)
+- [sFSCpy — Python](https://github.com/SR-Wiki/sFSCpy)
+- [sFSCm — MATLAB](https://github.com/SR-Wiki/sFSCm)
+- [sFSCj — Fiji/ImageJ](https://github.com/SR-Wiki/sFSCj)
 
 This project accompanies the manuscript **Single-acquisition estimation of anisotropic 3D resolution in super-resolution fluorescence microscopy**. Final bibliographic details and DOI will be added after publication. The manuscript also discusses broader method developments; this Wiki documents the three **currently exposed software analysis modes** (sFRC, sFSC/DRI and srFRC), without implying that a standalone srFSC entry point is available in all repositories.
 
-> **Development status:** This repository is still in heavy development. If you encounter any issues or unexpected behavior, please [file an issue](https://github.com/SR-Wiki/srFRCm/issues).
+> **Development status:** This repository is still in heavy development. If you encounter any issues or unexpected behavior, please [file an issue](https://github.com/SR-Wiki/sFSCm/issues).
 
-[Repository](https://github.com/SR-Wiki/srFRCm) · [README](https://github.com/SR-Wiki/srFRCm#readme) · [Documentation index](https://github.com/SR-Wiki/srFRCm/wiki/Home)
+[Repository](https://github.com/SR-Wiki/sFSCm) · [README](https://github.com/SR-Wiki/sFSCm#readme) · [Documentation index](https://github.com/SR-Wiki/sFSCm/wiki/Home)

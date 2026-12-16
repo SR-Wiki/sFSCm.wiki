@@ -41,4 +41,4 @@ The local estimator does **not** perform the global extrapolation workflow. The 
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCm)
+[Wiki home](https://github.com/SR-Wiki/sFSCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCm)

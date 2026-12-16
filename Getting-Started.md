@@ -1,6 +1,6 @@
 # Getting started — MATLAB
 
-This guide covers **srFRCm**, the numerical reference implementation described in the project README.
+This guide covers **sFSCm**, the numerical reference implementation described in the project README.
 
 ## Installation
 
@@ -9,13 +9,13 @@ The currently documented tested environment is **Windows 10 with MATLAB R2022b**
 Clone the repository in a **terminal** (the following is not a MATLAB statement):
 
 ```bash
-git clone https://github.com/SR-Wiki/srFRCm.git
+git clone https://github.com/SR-Wiki/sFSCm.git
 ```
 
 Then configure the MATLAB search path:
 
 ```matlab
-root = 'path/to/srFRCm';
+root = 'path/to/sFSCm';
 addpath(fullfile(root, 'src'));
 addpath(fullfile(root, 'src', 'Utils'));
 addpath(fullfile(root, 'src', 'fSNR'));
@@ -56,7 +56,7 @@ The array `volume` must be loaded and checked for ordering before the sFSC call.
 
 ## Example scripts
 
-Use `demos/sFRC_demo.m`, `demos/sFSC_demo.m`, and `demos/srFRC_demo.m`. Extract the [shared example data](https://github.com/SR-Wiki/srFRCj/releases/download/v1.0/example_data.zip) into the repository `example_data/` directory, check each sample file and sampling value, then run:
+Use `demos/sFRC_demo.m`, `demos/sFSC_demo.m`, and `demos/srFRC_demo.m`. Extract the [shared example data](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip) into the repository `example_data/` directory, check each sample file and sampling value, then run:
 
 ```matlab
 sFRC_demo;
@@ -64,8 +64,8 @@ sFSC_demo;
 srFRC_demo;
 ```
 
-For a complete description see [advancedParameters.md](https://github.com/SR-Wiki/srFRCm/blob/main/docs/advancedParameters.md).
+For a complete description see [advancedParameters.md](https://github.com/SR-Wiki/sFSCm/blob/main/docs/advancedParameters.md).
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCm)
+[Wiki home](https://github.com/SR-Wiki/sFSCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCm)

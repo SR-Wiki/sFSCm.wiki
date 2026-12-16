@@ -41,4 +41,4 @@ The result is a structure (or structure array for a batch), containing correlati
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCm)
+[Wiki home](https://github.com/SR-Wiki/sFSCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCm)

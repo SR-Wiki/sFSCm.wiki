@@ -48,4 +48,4 @@ State the image modality, frame/volume pairing policy, physical spacing and unit
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCm)
+[Wiki home](https://github.com/SR-Wiki/sFSCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCm)

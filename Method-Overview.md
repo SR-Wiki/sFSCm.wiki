@@ -48,8 +48,8 @@ When evaluating **computationally reconstructed** super-resolution images, simpl
 
 ## Manuscript
 
-This project accompanies the manuscript **Single-acquisition estimation of anisotropic 3D resolution in super-resolution fluorescence microscopy**. Bibliographic details and DOI should be added after publication. See the repository [README](https://github.com/SR-Wiki/srFRCm#readme) for project-specific availability and the [shared example data](https://github.com/SR-Wiki/srFRCj/releases/download/v1.0/example_data.zip).
+This project accompanies the manuscript **Single-acquisition estimation of anisotropic 3D resolution in super-resolution fluorescence microscopy**. Bibliographic details and DOI should be added after publication. See the repository [README](https://github.com/SR-Wiki/sFSCm#readme) for project-specific availability and the [shared example data](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip).
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCm)
+[Wiki home](https://github.com/SR-Wiki/sFSCm/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCm)
